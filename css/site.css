@@ -1,5 +1,5 @@
 :root {
-  --bg: #070b12;
+  --bg: #0b120e;
   --bg-raise: #101722;
   --ink: #efe6d6;
   --muted: #b7ab9a;
@@ -26,6 +26,25 @@ body {
   font-family: var(--serif);
   font-size: 1.0625rem;
   line-height: 1.55;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 8% 14%, rgba(231, 199, 154, 0.75) 50%, transparent 52%),
+    radial-gradient(1.4px 1.4px at 72% 10%, rgba(231, 199, 154, 0.5) 50%, transparent 52%),
+    radial-gradient(1px 1px at 46% 62%, rgba(190, 206, 168, 0.45) 50%, transparent 52%),
+    radial-gradient(1px 1px at 90% 58%, rgba(231, 199, 154, 0.4) 50%, transparent 52%),
+    radial-gradient(ellipse 80% 55% at 50% 8%, rgba(86, 118, 74, 0.28), transparent 62%),
+    linear-gradient(180deg, rgba(8, 14, 11, 0.78), rgba(8, 14, 11, 0.9)),
+    url("../assets/naturaleza.jpg");
+  background-size: 480px 420px, 480px 420px, 480px 420px, 480px 420px, auto, auto, cover;
+  background-repeat: repeat, repeat, repeat, repeat, no-repeat, no-repeat, no-repeat;
+  background-position: center;
 }
 
 img {
@@ -77,7 +96,7 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: 1.15rem 1.4rem 1.6rem;
-  background: linear-gradient(to bottom, rgba(7, 11, 18, 0.94) 55%, rgba(7, 11, 18, 0));
+  background: linear-gradient(to bottom, rgba(8, 14, 11, 0.94) 55%, rgba(8, 14, 11, 0));
 }
 
 .brand {
@@ -110,8 +129,16 @@ a {
   justify-content: center;
   padding: 5rem 1.25rem 2.25rem;
   background:
-    radial-gradient(ellipse 72% 58% at 50% 42%, #1a2740 0%, var(--bg) 70%);
+    radial-gradient(ellipse 58% 50% at 50% 46%, rgba(48, 74, 46, 0.45), transparent 72%);
   scroll-margin-top: 0;
+}
+
+.hero-note {
+  margin: 1.35rem 0 0;
+  color: var(--copper);
+  font-style: italic;
+  letter-spacing: 0.08em;
+  font-size: 0.95rem;
 }
 
 .foil-stage {
@@ -259,12 +286,25 @@ a {
   padding-bottom: 1rem;
 }
 
+.kicker {
+  margin: 0 0 0.8rem;
+  color: #c5d4b4;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
 .lead {
   max-width: 36rem;
   margin: 0;
   font-size: clamp(1.45rem, 2.6vw, 2.05rem);
   font-style: italic;
   line-height: 1.35;
+}
+
+.aside {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  color: var(--muted);
 }
 
 .text-link {

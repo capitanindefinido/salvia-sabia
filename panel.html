@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel · Salvia Sabia</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b120e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e7c79a' d='M16 4c2 6 2 10 0 16-2-6-2-10 0-16zm0 8c6 2 10 2 14 0-4 2-8 2-14 0z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/site.css?v=11">
+</head>
+<body>
+  <a class="skip" href="#panel">Saltar al contenido</a>
+
+  <header class="site-head">
+    <a class="brand" href="index.html">Salvia Sabia</a>
+    <nav class="site-nav" aria-label="Sitio">
+      <a href="encuentro.html">Encuentro</a>
+      <a href="notas.html">Notas</a>
+      <a href="index.html#alquimia">Sesiones</a>
+      <a href="index.html#esencia">Esencia</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="panel" class="notes panel" data-panel>
+    <p class="kicker">Panel</p>
+    <h1>Subir una nota</h1>
+
+    <form data-lock>
+      <label>
+        Clave
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <div class="actions">
+        <button type="submit">Entrar</button>
+      </div>
+      <p class="aside" data-lock-status role="status"></p>
+    </form>
+
+    <form data-editor hidden>
+      <label>
+        Título
+        <input name="title" maxlength="120" required>
+      </label>
+      <label>
+        Fecha
+        <input name="date" type="date" required>
+      </label>
+      <label>
+        Texto
+        <textarea name="text" required></textarea>
+      </label>
+      <p class="aside">Una línea en blanco separa los párrafos.</p>
+      <label>
+        Foto, si quieres
+        <input name="photo" type="file" accept="image/jpeg,image/png,image/webp">
+      </label>
+      <label>
+        Texto de la foto
+        <input name="alt" maxlength="180">
+      </label>
+      <div class="actions">
+        <button type="submit">Publicar</button>
+        <button type="button" data-out>Cerrar</button>
+      </div>
+      <p class="aside" data-status role="status"></p>
+    </form>
+
+    <h2>Ya publicadas</h2>
+    <ul class="published" data-published></ul>
+  </main>
+
+  <footer class="site-foot">
+    <p><a href="panel.html" aria-current="page">Panel</a></p>
+    <p>Que este sea un espacio para escucharte y elegirte.</p>
+    <p>© 2026 Salvia Sabia. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/panel.js?v=2"></script>
+</body>
+</html>
